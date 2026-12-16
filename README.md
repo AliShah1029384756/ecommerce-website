@@ -1,5 +1,8 @@
 # ECommerce Website
 
+> **Browser preview:** [E-Commerce storefront preview](https://alishah1029384756.github.io/AliShah1029384756/demos/#shop) — standalone sample-data preview; not connected to the original backend.
+
+
 ![Course](https://img.shields.io/badge/Course-Web%20Development-0ea5e9)
 ![Stack](https://img.shields.io/badge/Stack-Node.js%20Express%20MongoDB-16a34a)
 
